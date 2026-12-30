@@ -1,0 +1,110 @@
+{
+  "scheme": "dark",
+  "colors": {
+    "background": "#000000",
+    "card": "#08090A",
+    "text": "#F4F8F6",
+    "muted": "#A4A6A8",
+    "button": "#0D0E10",
+    "buttonText": "#FFFFFF",
+    "status": "#10D9A3",
+    "social": "#FFFFFF",
+    "accent": "#1769FF"
+  },
+  "background": {
+    "style": "solid"
+  },
+  "cards": "glow",
+  "bar": "capsule",
+  "radius": 20,
+  "character": "35e6140caf6e4d679fcc6a265e56eea3",
+  "characterCredit": "Sketchfab",
+  "tabs": [
+    {
+      "id": "home",
+      "title": "Home",
+      "icon": "house.fill",
+      "hidden": false
+    },
+    {
+      "id": "social",
+      "title": "Visual",
+      "icon": "eye.fill",
+      "hidden": false
+    },
+    {
+      "id": "skins",
+      "title": "Skin",
+      "icon": "gearshape.fill",
+      "hidden": false
+    },
+    {
+      "id": "functions",
+      "title": "Info",
+      "icon": "info.circle.fill",
+      "hidden": false
+    }
+  ],
+  "hidden": [
+    "home.character",
+    "home.summary",
+    "home.skinsButton",
+    "home.welcome"
+  ],
+  "modules": [
+    {
+      "name": "Aimdrag",
+      "detail": "Cuenta rojo (Sobre cabeza)",
+      "icon": "scope"
+    },
+    {
+      "name": "Cuello",
+      "detail": "Cuenta rojo (Zona cervical)",
+      "icon": "target"
+    },
+    {
+      "name": "Pecho",
+      "detail": "Cuenta rojo en el (Torso)",
+      "icon": "dot.viewfinder"
+    },
+    {
+      "name": "Aim Head",
+      "detail": "Aimbot Cabeza",
+      "icon": "scope"
+    },
+    {
+      "name": "Balas Magica",
+      "detail": "Fov Espansivo",
+      "icon": "location.fill"
+    },
+    {
+      "name": "Aim Lock",
+      "detail": "Respuesta rápida de enfoque",
+      "icon": "bolt.fill"
+    }
+  ],
+  "texts": {
+    "login.title": "Dark Reset",
+    "login.subtitle": "Ingresa tu Key de acceso",
+    "login.placeholder": "Ingresa tu Key de acceso",
+    "login.button": "Entrar",
+    "login.footer": " ",
+    "home.status": "Online",
+    "home.subtitle": "Free Fire",
+    "home.stageLabel": "PERSONAJE 3D",
+    "home.installed": "AIMBOTS DARK RESET",
+    "social.title": "Redes Dark Reset",
+    "social.developerName": "Dark Reset",
+    "social.developerText": "Desarrollador oficial"
+  },
+  "links": {
+    "developer": "https://discord.gg/Darkreset",
+    "community": "https://discord.gg/Darkreset"
+  },
+  "screens": {
+    "login": {
+      "panel": "card",
+      "field": "outline"
+    }
+  }
+}
